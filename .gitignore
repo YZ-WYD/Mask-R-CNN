@@ -1,0 +1,39 @@
+# --- Python 通用 ---
+__pycache__/
+*.pyc
+
+# --- 深度学习模型权重 (这些很大，必须忽略) ---
+*.pth
+*.pt
+*.pkl
+*.h5
+checkpoints/
+weights/
+output/
+logs/
+
+# --- 数据集 (遥感影像等) ---
+*.tif
+*.tiff
+*.img
+*.dat
+*.shp
+*.shx
+*.dbf
+*.prj
+# --- 必须忽略的特定数据和输出文件夹 (红框内容) ---
+datasets/
+img/
+img_out_4species/
+img_out_final/
+img_out_geotiff/
+logs/
+logs_forest_nanning_1/
+logs_pytorch/
+map_out/
+model_data/
+
+# --- IDE 和 Python 缓存 (图中也能看到，建议忽略) ---
+.idea/
+__pycache__/
+*.pyc
